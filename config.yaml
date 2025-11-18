@@ -1,0 +1,21 @@
+serial_port: "/dev/ttyACM0"
+baud: 115200
+
+obstacle_stop_cm: 10
+follow_speed_percent: 55
+turn_90_ms: 450
+
+april_targets:
+  kitchen_id: 0
+  table_ids: [1,2,3]
+
+vision:
+  preview: true
+  camera_index: 0
+  frame_width: 424
+  frame_height: 240
+  fps: 20
+
+telegram:
+  token: "8140327281:AAFZaSV5rTLfRtXmEcXyfPAsPOHdj29PHME"
+  admin_chat_id: null
